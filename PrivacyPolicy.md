@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Oath, Privacy Policy**
-Last updated: November 16, 2026
+Last updated: December 22, 2026
 
 ## 1. Who we are and what this covers
 Oath ("Oath", "we", "us", "our") is an iOS app for focus, recorded work sessions, friends, app blocking, habits and alarms, made by Shavit Brosh in Israel, who is the controller of the personal data described here. This policy explains what information the App collects, what stays on your phone, what leaves it, who can see it, who it goes to and why, how long we keep it, and what you can do about it. It applies to the Oath app, its widgets and extensions, our servers, and the email and support channels listed at the end.
@@ -86,6 +86,8 @@ Oath includes the Meta (Facebook) SDK to measure whether people who install Oath
 
 With those events, the Meta SDK also sends the title of the screen you were on and, if a link opened Oath, that link. From time to time it also sends Meta sampled information about Oath itself, such as the layout of elements on its screens. Meta uses that to improve its ad systems and build new features, and says it is not used to deliver ads.
 
+Oath also includes Airbridge (by AB180), a measurement service that tells us which ad or link led to an install, across Meta, TikTok and creator links. Airbridge receives install, open and purchase events, device details such as the model and iOS version, and an identifier for your device that is specific to Oath. If you allow tracking, it also receives your device's advertising identifier.
+
 We use this data only to measure advertising. It is never used to show you ads inside Oath. You can change your choice at any time in iOS Settings under Privacy & Security, then Tracking.
 
 ### 3.12 Subscriptions
@@ -128,6 +130,7 @@ Ghost Feed loads the Instagram, TikTok and YouTube websites inside Oath and hide
 | Apple | App Store, payments, Sign in with Apple, push delivery, Screen Time, speech recognition, Vision, Core Motion, photo picker, music search and previews | As described in Apple's privacy policy, including your song searches |
 | Google | Sign in with Google (optional) | Your Google account identifier and email, if you choose it |
 | Meta (Facebook SDK) | Ad measurement and attribution; Meta also uses the screen layout samples to improve its ad systems | Install, open and purchase events with the screen title and the link that opened Oath; sampled screen layouts; advertising identifier only if you allow tracking |
+| Airbridge (AB180) | Install attribution across ad channels | Install, open and purchase events, device model and iOS version, an Oath-specific device identifier; advertising identifier only if you allow tracking |
 | Superwall | Paywall display and measurement | Account identifier, first name if given, paywall events |
 | OpenAI | Reading book covers, brain dump | The single photo or text you submit, processed and not stored |
 | Google Books and Open Library | Book cover and page count lookup | Book title and author |
